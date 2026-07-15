@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">DeepL</title>
+  <desc id="desc">A blue translation mark with the letters DL</desc>
+  <rect width="64" height="64" rx="14" fill="#0f2b46"/>
+  <path d="M12 17h25v8H20v14h17v8H12z" fill="#42a5f5"/>
+  <path d="M43 17h9l-7 15 7 15h-9l-7-15z" fill="#fff"/>
+  <path d="M21 52h27" stroke="#42a5f5" stroke-width="3" stroke-linecap="round"/>
+</svg>
